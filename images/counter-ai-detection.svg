@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <clipPath id="frame"><rect x="20" y="50" width="620" height="560" rx="6"/></clipPath>
+    <marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffd166"/>
+    </marker>
+  </defs>
+  <rect width="960" height="640" fill="#ffffff"/>
+  <text x="480" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f3a5f">Overhead counter camera with AI concealment detection (illustration)</text>
+
+  <!-- camera frame -->
+  <rect x="20" y="50" width="620" height="560" rx="6" fill="#2b2f36"/>
+  <g clip-path="url(#frame)">
+    <!-- staff side + case -->
+    <rect x="20" y="50" width="620" height="205" fill="#363b44"/>
+    <rect x="60" y="138" width="540" height="92" rx="4" fill="#4b6a7a" fill-opacity="0.75" stroke="#7fa7ba"/>
+    <g fill="none" stroke="#e9c46a" stroke-width="3">
+      <circle cx="110" cy="184" r="9"/><circle cx="160" cy="184" r="9"/><circle cx="210" cy="184" r="9"/>
+      <circle cx="450" cy="184" r="9"/><circle cx="500" cy="184" r="9"/><circle cx="550" cy="184" r="9"/>
+    </g>
+    <rect x="300" y="162" width="60" height="44" rx="3" fill="none" stroke="#7fa7ba" stroke-dasharray="4 3"/>
+    <text x="330" y="224" text-anchor="middle" font-size="10" fill="#cfe3ec">empty case slot</text>
+    <text x="330" y="128" text-anchor="middle" font-size="12" font-weight="bold" fill="#aab4c0" letter-spacing="2">STAFF SIDE · display case (glass top)</text>
+
+    <!-- zone line -->
+    <line x1="20" y1="256" x2="640" y2="256" stroke="#ff4d6d" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="630" y="250" text-anchor="end" font-size="11" fill="#ff8fa3">zone line: customer hand crossing → alert</text>
+    <text x="40" y="276" font-size="12" font-weight="bold" fill="#aab4c0" letter-spacing="2">CUSTOMER SIDE</text>
+
+    <!-- showing mat with tray -->
+    <rect x="190" y="282" width="280" height="130" rx="8" fill="#5a1f2c"/>
+    <text x="330" y="302" text-anchor="middle" font-size="11" fill="#e8b4c0">SHOWING MAT · slotted tray</text>
+    <g fill="#451722" stroke="#8a5563" stroke-width="2">
+      <circle cx="260" cy="355" r="24"/><circle cx="330" cy="355" r="24"/><circle cx="400" cy="355" r="24"/>
+    </g>
+    <g fill="none" stroke="#e9c46a" stroke-width="4">
+      <circle cx="260" cy="355" r="12"/><circle cx="330" cy="355" r="12"/>
+    </g>
+    <g fill="#e8f7ff">
+      <path d="M260,338 l5,5 -5,5 -5,-5 z"/><path d="M330,338 l5,5 -5,5 -5,-5 z"/>
+    </g>
+    <circle cx="400" cy="355" r="30" fill="none" stroke="#ff4d6d" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <text x="400" y="400" text-anchor="middle" font-size="11" font-weight="bold" fill="#ff8fa3">EMPTY SLOT</text>
+
+    <!-- object bbox -->
+    <rect x="234" y="329" width="52" height="52" fill="none" stroke="#2ec4b6" stroke-width="2"/>
+    <rect x="234" y="314" width="70" height="15" fill="#2ec4b6"/>
+    <text x="238" y="325" font-size="11" font-weight="bold" fill="#0b2a27">ring 0.96</text>
+
+    <!-- customer from above -->
+    <ellipse cx="330" cy="612" rx="130" ry="58" fill="#3d5a80"/>
+    <ellipse cx="330" cy="580" rx="44" ry="40" fill="#5b4636"/>
+
+    <!-- arms -->
+    <g stroke="#5c7aa3" stroke-width="22" stroke-linecap="round" fill="none">
+      <path d="M232,562 L192,472 L250,412"/>
+      <path d="M428,562 L500,482 L466,532"/>
+    </g>
+    <ellipse cx="255" cy="404" rx="16" ry="12" fill="#c99a7a"/>
+    <ellipse cx="463" cy="538" rx="15" ry="14" fill="#c99a7a"/>
+
+    <!-- pose skeleton -->
+    <g stroke="#4cc9f0" stroke-width="3" fill="none">
+      <path d="M232,562 L192,472 L250,412"/>
+      <path d="M428,562 L500,482 L466,532"/>
+      <line x1="232" y1="562" x2="428" y2="562"/>
+    </g>
+    <g fill="#4cc9f0">
+      <circle cx="232" cy="562" r="5"/><circle cx="192" cy="472" r="5"/><circle cx="250" cy="412" r="5"/>
+      <circle cx="428" cy="562" r="5"/><circle cx="500" cy="482" r="5"/><circle cx="466" cy="532" r="5"/>
+      <circle cx="330" cy="562" r="5"/>
+    </g>
+
+    <!-- trajectory -->
+    <path d="M410,378 C440,420 478,462 468,516" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ay)"/>
+    <text x="520" y="430" font-size="12" font-weight="bold" fill="#ffd166">hand path:</text>
+    <text x="520" y="446" font-size="12" fill="#ffd166">slot 3 → pocket</text>
+
+    <!-- hand bbox -->
+    <rect x="436" y="510" width="58" height="56" fill="none" stroke="#ff4d6d" stroke-width="2.5"/>
+    <rect x="436" y="494" width="124" height="16" fill="#ff4d6d"/>
+    <text x="440" y="506" font-size="11" font-weight="bold" fill="#fff">hand→pocket 0.87</text>
+
+    <!-- person bbox -->
+    <rect x="160" y="440" width="365" height="168" fill="none" stroke="#bde0fe" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="166" y="456" font-size="11" fill="#bde0fe">person #14</text>
+
+    <!-- HUD -->
+    <text x="32" y="72" font-family="Menlo, Consolas, monospace" font-size="12" fill="#9fe8d0">CAM 07 · COUNTER 2 · OVERHEAD · 30 fps   2026-12-03 14:36:12</text>
+    <circle cx="590" cy="68" r="6" fill="#ff3b30"/>
+    <text x="602" y="72" font-size="12" font-weight="bold" fill="#ff3b30">REC</text>
+  </g>
+
+  <!-- alert panel -->
+  <rect x="660" y="50" width="280" height="560" rx="8" fill="#ffffff" stroke="#e76f51" stroke-width="2"/>
+  <path d="M668,50 h264 a8,8 0 0 1 8,8 v42 h-280 v-42 a8,8 0 0 1 8,-8 z" fill="#e76f51"/>
+  <text x="800" y="83" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">ALERT · HIGH</text>
+  <g font-size="14" fill="#333">
+    <text x="676" y="130" font-size="16" font-weight="bold" fill="#b00020">Possible concealment</text>
+    <text x="676" y="152">Counter 2 · 14:36:12</text>
+
+    <text x="676" y="192" font-weight="bold" fill="#1f3a5f">Signals</text>
+    <text x="676" y="216">• Hand→pocket gesture (0.87)</text>
+    <text x="676" y="240">• Item left tray slot 3</text>
+    <text x="676" y="264">• RFID: ring A1234 left mat,</text>
+    <text x="688" y="284">not returned, not sold</text>
+    <text x="676" y="308">• Item on mat for 4 min</text>
+
+    <text x="676" y="348" font-weight="bold" fill="#1f3a5f">Item</text>
+    <text x="676" y="372">18k diamond ring · A1234</text>
+    <text x="676" y="394">$3,200 · case 2, slot 3</text>
+
+    <text x="676" y="434" font-weight="bold" fill="#1f3a5f">Automatic actions</text>
+    <text x="676" y="458">• 10 s clip sent to staff phones</text>
+    <text x="676" y="482">• Exit door set to HOLD</text>
+    <text x="676" y="506">• Manager notified</text>
+  </g>
+  <rect x="676" y="540" width="248" height="40" rx="6" fill="#1f3a5f"/>
+  <text x="800" y="566" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">VIEW CLIP</text>
+
+  <text x="330" y="630" text-anchor="middle" font-size="12" font-style="italic" fill="#777">Two independent signals (video gesture + RFID item left mat) make a high-confidence alert.</text>
+</svg>

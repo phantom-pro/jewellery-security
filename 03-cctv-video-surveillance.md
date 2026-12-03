@@ -11,6 +11,8 @@ CCTV in a jewellery store has four jobs:
 
 ## 1. Resolution requirements: DORI
 
+![DORI resolution levels](images/dori-resolution.svg)
+
 **EN 62676-4** defines four levels, measured in pixels per metre (px/m) at the target:
 
 | Level | px/m | What you can do | Typical use |
@@ -34,6 +36,8 @@ Quick calculation:
 
 ## 2. Camera positions
 
+![Camera positions on an example floor plan](images/store-floor-plan.svg)
+
 ### Must-have views
 
 | Position | Purpose | Camera type |
@@ -51,6 +55,8 @@ Quick calculation:
 | **Window displays** | Window smash, people casing displays | Fixed |
 
 ### Placement tips
+
+![Entrance camera mounting: good vs bad angle](images/entrance-camera-angle.svg)
 
 - **Faces at entry**: mount at about 2.0–2.5 m, angled shallowly (under ~15–20° down) so caps
   and hoods don't hide the face.

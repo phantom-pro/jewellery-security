@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d62828"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2a9d8f"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="520" fill="#ffffff"/>
+  <text x="550" y="22" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f3a5f">Item status tracking: every piece must be accounted for</text>
+
+  <!-- states -->
+  <g font-size="16" font-weight="bold" text-anchor="middle">
+    <rect x="50" y="110" width="170" height="64" rx="12" fill="#e9ecef" stroke="#6c757d" stroke-width="2"/>
+    <text x="135" y="140" fill="#333">IN SAFE</text>
+    <text x="135" y="160" font-size="12" font-weight="normal" fill="#555">overnight / reserve</text>
+
+    <rect x="300" y="110" width="170" height="64" rx="12" fill="#dbe7f3" stroke="#3a6a96" stroke-width="2"/>
+    <text x="385" y="140" fill="#1f3a5f">IN CASE</text>
+    <text x="385" y="160" font-size="12" font-weight="normal" fill="#555">read by case antenna</text>
+
+    <rect x="550" y="110" width="170" height="64" rx="12" fill="#dbe7f3" stroke="#3a6a96" stroke-width="2"/>
+    <text x="635" y="140" fill="#1f3a5f">ON MAT</text>
+    <text x="635" y="160" font-size="12" font-weight="normal" fill="#555">in front of customer</text>
+
+    <rect x="860" y="40" width="200" height="60" rx="12" fill="#e3f4f1" stroke="#2a9d8f" stroke-width="2"/>
+    <text x="960" y="68" fill="#1d6f65">SOLD</text>
+    <text x="960" y="87" font-size="12" font-weight="normal" fill="#555">linked to POS sale</text>
+
+    <rect x="860" y="125" width="200" height="66" rx="12" fill="#fff4dc" stroke="#e9a23b" stroke-width="2"/>
+    <text x="960" y="153" fill="#8a5a00">APPROVED OUT</text>
+    <text x="960" y="173" font-size="12" font-weight="normal" fill="#555">repair · photo · transfer</text>
+
+    <rect x="860" y="225" width="200" height="70" rx="12" fill="#fde2e2" stroke="#d62828" stroke-width="3"/>
+    <text x="960" y="256" fill="#b00020">MISSING</text>
+    <text x="960" y="277" font-size="12" font-weight="normal" fill="#b00020">exception → ALERT</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#444" stroke-width="2.2" fill="none" marker-end="url(#a)">
+    <line x1="222" y1="130" x2="296" y2="130"/>
+    <line x1="298" y1="158" x2="224" y2="158"/>
+    <line x1="472" y1="130" x2="546" y2="130"/>
+    <path d="M600,176 C580,235 420,235 400,178"/>
+    <line x1="722" y1="140" x2="856" y2="155"/>
+  </g>
+  <line x1="722" y1="122" x2="856" y2="72" stroke="#2a9d8f" stroke-width="2.2" marker-end="url(#ag)"/>
+  <line x1="722" y1="166" x2="856" y2="252" stroke="#d62828" stroke-width="3" marker-end="url(#ar)"/>
+
+  <g font-size="12" fill="#333" text-anchor="middle">
+    <text x="259" y="122">opening</text>
+    <text x="259" y="176">closing</text>
+    <text x="509" y="122">shown</text>
+    <text x="500" y="250">returned (tag / ID checked)</text>
+    <text x="772" y="88" fill="#1d6f65">POS sale</text>
+    <text x="800" y="140">staff approval</text>
+    <text x="760" y="232" fill="#b00020" font-weight="bold">none of these</text>
+    <text x="760" y="247" fill="#b00020" font-weight="bold">within N seconds</text>
+  </g>
+
+  <text x="960" y="322" text-anchor="middle" font-size="12" fill="#b00020">→ staff phones + manager</text>
+  <text x="960" y="340" text-anchor="middle" font-size="12" fill="#b00020">→ exit door set to HOLD</text>
+
+  <!-- what each alert contains -->
+  <rect x="50" y="300" width="760" height="190" rx="12" fill="#fafbfc" stroke="#ccd5de" stroke-width="1.5"/>
+  <text x="70" y="332" font-size="16" font-weight="bold" fill="#1f3a5f">Every MISSING exception automatically gets:</text>
+  <g font-size="14" fill="#333">
+    <text x="80" y="362">• Video clip from the case camera when the item was removed</text>
+    <text x="80" y="388">• Video clip from the overhead camera above the showing mat</text>
+    <text x="80" y="414">• Staff ID of whoever opened the case (electronic lock log)</text>
+    <text x="80" y="440">• Face shot from the entrance camera for that time window</text>
+    <text x="80" y="466">• Item record: photo, weight, stones, inscription, value</text>
+  </g>
+
+  <text x="550" y="510" text-anchor="middle" font-size="12" font-style="italic" fill="#777">Checks run in real time, hourly, and at opening / closing (count in the safe = count out of the safe ± sales).</text>
+</svg>

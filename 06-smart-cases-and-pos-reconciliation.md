@@ -86,6 +86,8 @@ the case. For diamonds, check the inscription or use a tester. See file 10.
 
 ## 4. POS / inventory reconciliation
 
+![Item status tracking and reconciliation](images/item-state-reconciliation.svg)
+
 ### Item statuses
 
 Every item ID has one status:

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="650" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f3a5f">Layered jewellery store security</text>
+
+  <!-- concentric layers -->
+  <circle cx="290" cy="340" r="285" fill="#f3f6fa" stroke="#8fa3b8" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="290" cy="340" r="258" fill="#dbe7f3" stroke="#fff" stroke-width="3"/>
+  <circle cx="290" cy="340" r="203" fill="#b9d4ea" stroke="#fff" stroke-width="3"/>
+  <circle cx="290" cy="340" r="148" fill="#8fb8dc" stroke="#fff" stroke-width="3"/>
+  <circle cx="290" cy="340" r="93" fill="#5b8fc0" stroke="#fff" stroke-width="3"/>
+  <circle cx="290" cy="340" r="45" fill="#1f3a5f"/>
+
+  <text x="290" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#5c6f84">RECOVER</text>
+  <text x="290" y="112" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">DETER</text>
+  <text x="290" y="168" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">DETECT</text>
+  <text x="290" y="223" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">DELAY</text>
+  <text x="290" y="278" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">RESPOND</text>
+  <text x="290" y="346" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">STOCK</text>
+
+  <!-- legend -->
+  <g font-size="14" fill="#333">
+    <rect x="600" y="92" width="22" height="22" rx="4" fill="#dbe7f3" stroke="#8fa3b8"/>
+    <text x="632" y="108" font-weight="bold" fill="#1f3a5f">Deter</text>
+    <text x="632" y="130">Visible cameras, public-view monitor,</text>
+    <text x="632" y="149">buzz-in door, greeting every customer</text>
+
+    <rect x="600" y="187" width="22" height="22" rx="4" fill="#b9d4ea"/>
+    <text x="632" y="203" font-weight="bold" fill="#1f3a5f">Detect</text>
+    <text x="632" y="225">Alarms, RFID tags, smart cases,</text>
+    <text x="632" y="244">AI video analytics, staff observation</text>
+
+    <rect x="600" y="282" width="22" height="22" rx="4" fill="#8fb8dc"/>
+    <text x="632" y="298" font-weight="bold" fill="#1f3a5f">Delay</text>
+    <text x="632" y="320">Rated glass, safes, vestibule,</text>
+    <text x="632" y="339">fog generator, bollards</text>
+
+    <rect x="600" y="377" width="22" height="22" rx="4" fill="#5b8fc0"/>
+    <text x="632" y="393" font-weight="bold" fill="#1f3a5f">Respond</text>
+    <text x="632" y="415">Panic buttons, 24/7 monitoring,</text>
+    <text x="632" y="434">police link, off-site video</text>
+
+    <rect x="600" y="472" width="22" height="22" rx="4" fill="#f3f6fa" stroke="#8fa3b8" stroke-dasharray="4 3"/>
+    <text x="632" y="488" font-weight="bold" fill="#1f3a5f">Recover</text>
+    <text x="632" y="510">Item records, inscriptions,</text>
+    <text x="632" y="529">crime-alert networks, insurance</text>
+  </g>
+
+  <text x="450" y="640" text-anchor="middle" font-size="14" font-style="italic" fill="#555">No single layer is enough: a thief who beats one layer should be stopped by the next.</text>
+</svg>

@@ -65,6 +65,8 @@ Two doors with a small space between them, and only one open at a time.
 
 ## 3. RFID / EAS exit portals
 
+![RFID exit portal](images/rfid-exit-portal.svg)
+
 See file 05 for full detail. Summary:
 - Detect **tagged, unsold** items passing the door.
 - RFID identifies **which item**.

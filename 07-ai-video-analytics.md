@@ -40,6 +40,8 @@ Camera frames ─► Person detection ─► Tracking ─► Pose estimation ─
 
 ## 2. What concealment analytics can detect
 
+![AI concealment detection on an overhead counter camera](images/counter-ai-detection.svg)
+
 ### Concealment behaviours
 
 | Behaviour | Detection approach |

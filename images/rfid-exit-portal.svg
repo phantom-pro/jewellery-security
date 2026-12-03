@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 580" width="1100" height="580" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d62828"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2a9d8f"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="580" fill="#ffffff"/>
+  <text x="550" y="34" text-anchor="middle" font-size="21" font-weight="bold" fill="#1f3a5f">RFID exit portal: how an unsold item is detected</text>
+
+  <!-- floor -->
+  <line x1="30" y1="420" x2="660" y2="420" stroke="#888" stroke-width="3"/>
+
+  <!-- doorway -->
+  <rect x="250" y="110" width="200" height="310" fill="#f7f9fb" stroke="#666" stroke-width="4"/>
+  <text x="350" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#666" letter-spacing="3">EXIT</text>
+
+  <!-- antennas -->
+  <rect x="218" y="180" width="24" height="240" rx="6" fill="#8e7cc3"/>
+  <rect x="458" y="180" width="24" height="240" rx="6" fill="#8e7cc3"/>
+  <text x="230" y="172" text-anchor="middle" font-size="11" fill="#5b4a91">antenna</text>
+  <text x="470" y="172" text-anchor="middle" font-size="11" fill="#5b4a91">antenna</text>
+
+  <!-- radio waves -->
+  <g fill="none" stroke="#8e7cc3" stroke-width="2.5" stroke-opacity="0.7">
+    <path d="M250,255 A30,30 0 0 1 250,315"/>
+    <path d="M262,240 A50,50 0 0 1 262,330"/>
+    <path d="M274,225 A70,70 0 0 1 274,345"/>
+    <path d="M450,255 A30,30 0 0 0 450,315"/>
+    <path d="M438,240 A50,50 0 0 0 438,330"/>
+    <path d="M426,225 A70,70 0 0 0 426,345"/>
+  </g>
+
+  <!-- person -->
+  <g>
+    <line x1="342" y1="325" x2="326" y2="414" stroke="#2b3f5c" stroke-width="13" stroke-linecap="round"/>
+    <line x1="358" y1="325" x2="380" y2="414" stroke="#2b3f5c" stroke-width="13" stroke-linecap="round"/>
+    <rect x="328" y="214" width="44" height="116" rx="16" fill="#3d5a80"/>
+    <circle cx="350" cy="190" r="22" fill="#6c757d"/>
+    <line x1="350" y1="232" x2="376" y2="296" stroke="#3d5a80" stroke-width="11" stroke-linecap="round"/>
+    <rect x="348" y="278" width="20" height="22" rx="3" fill="#2b3f5c"/>
+    <rect x="352" y="283" width="13" height="10" rx="2" fill="#ffd166" stroke="#b8860b"/>
+  </g>
+  <line x1="352" y1="288" x2="150" y2="150" stroke="#b8860b" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="34" y="118" width="170" height="44" rx="6" fill="#fff8e1" stroke="#e9c46a"/>
+  <text x="44" y="136" font-size="13" font-weight="bold" fill="#8a5a00">Hidden ring in pocket</text>
+  <text x="44" y="154" font-size="12" fill="#8a5a00">RFID tag ID: A1234</text>
+
+  <!-- walk arrow -->
+  <line x1="250" y1="450" x2="450" y2="450" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="350" y="472" text-anchor="middle" font-size="13" fill="#444">walking out</text>
+
+  <!-- reader -->
+  <line x1="482" y1="220" x2="538" y2="220" stroke="#8e7cc3" stroke-width="3"/>
+  <rect x="540" y="190" width="140" height="62" rx="8" fill="#f1ecfa" stroke="#8e7cc3" stroke-width="2"/>
+  <text x="610" y="216" text-anchor="middle" font-size="14" font-weight="bold" fill="#5b4a91">RFID reader</text>
+  <text x="610" y="236" text-anchor="middle" font-size="12" fill="#5b4a91">reads tag: A1234</text>
+
+  <!-- database -->
+  <line x1="682" y1="221" x2="716" y2="221" stroke="#444" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="720" y="150" width="200" height="120" rx="10" fill="#eef5fb" stroke="#1f3a5f" stroke-width="2"/>
+  <text x="820" y="178" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f3a5f">Inventory / POS</text>
+  <text x="820" y="204" text-anchor="middle" font-size="13" fill="#333">lookup A1234</text>
+  <text x="820" y="228" text-anchor="middle" font-size="13" fill="#333">status = in_stock</text>
+  <text x="820" y="252" text-anchor="middle" font-size="13" font-weight="bold" fill="#d62828">(NOT SOLD)</text>
+
+  <!-- not sold -> alarm -->
+  <line x1="820" y1="272" x2="820" y2="306" stroke="#d62828" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="830" y="294" font-size="12" font-weight="bold" fill="#d62828">not sold</text>
+  <rect x="700" y="310" width="330" height="130" rx="10" fill="#fdecea" stroke="#e76f51" stroke-width="2"/>
+  <text x="716" y="338" font-size="15" font-weight="bold" fill="#b00020">ALARM: unsold item leaving</text>
+  <g font-size="13" fill="#333">
+    <text x="716" y="364">• Staff phone: "Ring A1234, $3,200"</text>
+    <text x="716" y="388">• Exit camera clip saved</text>
+    <text x="716" y="412">• Door set to HOLD (per policy)</text>
+  </g>
+
+  <!-- sold path -->
+  <path d="M922,190 L1065,190 L1065,470" fill="none" stroke="#2a9d8f" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+  <text x="972" y="182" font-size="12" font-weight="bold" fill="#1d6f65">if sold</text>
+  <rect x="700" y="474" width="380" height="76" rx="10" fill="#e8f6f3" stroke="#2a9d8f" stroke-width="2"/>
+  <text x="716" y="500" font-size="14" font-weight="bold" fill="#1d6f65">Sold item passes quietly</text>
+  <text x="716" y="522" font-size="13" fill="#333">B5520 → status: sold at POS 14:02</text>
+  <text x="716" y="541" font-size="13" fill="#333">→ no alarm, customer leaves normally</text>
+
+  <!-- footnote -->
+  <rect x="30" y="495" width="630" height="62" rx="8" fill="#f8f9fa" stroke="#dee2e6"/>
+  <text x="44" y="520" font-size="13" fill="#333"><tspan font-weight="bold">Foil-lined "booster" bags</tspan> can block tags. Pedestals with metal / foil</text>
+  <text x="44" y="542" font-size="13" fill="#333">detection alert when such a bag <tspan font-weight="bold">enters</tspan>, before any theft happens.</text>
+</svg>

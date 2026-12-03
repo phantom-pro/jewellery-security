@@ -163,6 +163,8 @@ Ram-raids drive vehicles through the shop front. Defences:
 
 ## 8. Layout and design for security
 
+![Example floor plan with cameras, sensors and detection points](images/store-floor-plan.svg)
+
 - **Counters between customers and stock**: customers never reach behind counters.
 - **Clear sight lines**: staff can see the whole floor from any point. Avoid tall displays
   that create blind spots.

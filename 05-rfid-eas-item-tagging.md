@@ -84,6 +84,8 @@ Metal reflects and detunes RF energy. To fix this:
 
 ## 5. Exit portals: how they work
 
+![RFID exit portal detecting an unsold item](images/rfid-exit-portal.svg)
+
 1. Every tag ID is registered in the inventory system with a status: `in-stock`, `sold`,
    `on-repair`, `transferred` and so on.
 2. At the POS, selling an item sets its status to `sold`.

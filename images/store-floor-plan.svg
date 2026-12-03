@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 780" width="1340" height="780" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1340" height="780" fill="#ffffff"/>
+  <text x="500" y="36" text-anchor="middle" font-size="21" font-weight="bold" fill="#1f3a5f">Example floor plan: cameras, sensors and detection points</text>
+
+  <!-- street -->
+  <rect x="0" y="705" width="1000" height="55" fill="#e9ecef"/>
+  <text x="500" y="740" text-anchor="middle" font-size="14" font-weight="bold" fill="#777" letter-spacing="3">STREET / PAVEMENT</text>
+
+  <!-- building -->
+  <rect x="40" y="60" width="920" height="600" fill="#fbfbfb" stroke="#333" stroke-width="6"/>
+
+  <!-- back-of-house walls -->
+  <line x1="40" y1="200" x2="960" y2="200" stroke="#333" stroke-width="4"/>
+  <line x1="280" y1="60" x2="280" y2="200" stroke="#333" stroke-width="4"/>
+  <line x1="560" y1="60" x2="560" y2="200" stroke="#333" stroke-width="4"/>
+  <line x1="780" y1="60" x2="780" y2="200" stroke="#333" stroke-width="4"/>
+  <!-- door gaps -->
+  <g fill="#fbfbfb">
+    <rect x="200" y="195" width="44" height="10"/>
+    <rect x="460" y="195" width="44" height="10"/>
+    <rect x="650" y="195" width="44" height="10"/>
+    <rect x="862" y="195" width="44" height="10"/>
+    <rect x="954" y="108" width="12" height="52"/>
+  </g>
+  <g stroke="#333" stroke-width="1.5" fill="none">
+    <path d="M200,200 A44,44 0 0 1 244,244" stroke-dasharray="3 3"/>
+    <line x1="954" y1="108" x2="954" y2="160" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- room labels -->
+  <g font-size="13" font-weight="bold" fill="#555" text-anchor="middle">
+    <text x="160" y="84">SAFE ROOM</text>
+    <text x="420" y="84">BACK OFFICE</text>
+    <text x="670" y="84">WORKSHOP / REPAIRS</text>
+    <text x="870" y="84">STAFF ENTRY</text>
+  </g>
+
+  <!-- safe room -->
+  <rect x="60" y="110" width="100" height="70" rx="4" fill="#6c757d"/>
+  <text x="110" y="142" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">SAFE</text>
+  <text x="110" y="160" text-anchor="middle" font-size="11" fill="#fff">TL-30 + time lock</text>
+
+  <!-- back office / workshop / staff -->
+  <rect x="330" y="118" width="130" height="40" rx="3" fill="#e9ecef" stroke="#999"/>
+  <text x="395" y="142" text-anchor="middle" font-size="11" fill="#333">Monitor + locked NVR</text>
+  <rect x="600" y="118" width="150" height="36" rx="3" fill="#e9ecef" stroke="#999"/>
+  <text x="675" y="140" text-anchor="middle" font-size="11" fill="#333">Repair bench</text>
+  <rect x="800" y="150" width="100" height="28" rx="3" fill="#e9ecef" stroke="#999"/>
+  <text x="850" y="168" text-anchor="middle" font-size="11" fill="#333">Staff lockers</text>
+  <rect x="922" y="100" width="24" height="8" fill="#8e7cc3"/>
+  <rect x="922" y="160" width="24" height="8" fill="#8e7cc3"/>
+  <rect x="930" y="176" width="12" height="12" fill="#333"/>
+  <text x="900" y="126" text-anchor="end" font-size="10" fill="#555">RFID portal</text>
+  <text x="900" y="139" text-anchor="end" font-size="10" fill="#555">+ card reader</text>
+
+  <!-- staff zones -->
+  <g fill="#fff4d6">
+    <rect x="44" y="230" width="66" height="330"/>
+    <rect x="300" y="204" width="400" height="36"/>
+    <rect x="890" y="230" width="66" height="330"/>
+  </g>
+  <g font-size="11" font-weight="bold" fill="#b08a2e" text-anchor="middle">
+    <text transform="translate(66,395) rotate(-90)">STAFF SIDE</text>
+    <text x="370" y="226">STAFF SIDE</text>
+    <text transform="translate(934,395) rotate(90)">STAFF SIDE</text>
+  </g>
+
+  <!-- counters / cases -->
+  <g fill="#cfe8f3" stroke="#3b7ea1" stroke-width="2">
+    <rect x="110" y="240" width="50" height="310" rx="3"/>
+    <rect x="300" y="240" width="400" height="50" rx="3"/>
+    <rect x="840" y="240" width="50" height="310" rx="3"/>
+  </g>
+  <g font-size="12" font-weight="bold" fill="#1f4f6b" text-anchor="middle">
+    <text transform="translate(139,395) rotate(-90)">COUNTER A · cases</text>
+    <text x="500" y="270">COUNTER B · high-value cases</text>
+    <text transform="translate(869,395) rotate(90)">COUNTER C · cases</text>
+  </g>
+
+  <!-- showing mats -->
+  <g fill="#5a1f2c">
+    <rect x="166" y="300" width="30" height="40" rx="3"/>
+    <rect x="166" y="440" width="30" height="40" rx="3"/>
+    <rect x="380" y="296" width="50" height="28" rx="3"/>
+    <rect x="560" y="296" width="50" height="28" rx="3"/>
+    <rect x="804" y="300" width="30" height="40" rx="3"/>
+    <rect x="804" y="440" width="30" height="40" rx="3"/>
+  </g>
+
+  <!-- POS -->
+  <rect x="640" y="208" width="48" height="26" rx="3" fill="#1f3a5f"/>
+  <text x="664" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">POS</text>
+
+  <!-- overhead counter cameras -->
+  <g fill="#2a9d8f" fill-opacity="0.10" stroke="#2a9d8f" stroke-width="2" stroke-dasharray="5 4">
+    <circle cx="178" cy="320" r="44"/>
+    <circle cx="178" cy="460" r="44"/>
+    <circle cx="405" cy="305" r="44"/>
+    <circle cx="585" cy="305" r="44"/>
+    <circle cx="822" cy="320" r="44"/>
+    <circle cx="822" cy="460" r="44"/>
+  </g>
+  <g fill="#2a9d8f">
+    <circle cx="178" cy="320" r="4"/>
+    <circle cx="178" cy="460" r="4"/>
+    <circle cx="405" cy="305" r="4"/>
+    <circle cx="585" cy="305" r="4"/>
+    <circle cx="822" cy="320" r="4"/>
+    <circle cx="822" cy="460" r="4"/>
+  </g>
+
+  <!-- floor overview fisheye -->
+  <circle cx="500" cy="440" r="150" fill="#2a9d8f" fill-opacity="0.05" stroke="#2a9d8f" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="500" cy="440" r="9" fill="#1f3a5f"/>
+  <circle cx="500" cy="440" r="4" fill="#9fe8d0"/>
+  <text x="500" y="470" text-anchor="middle" font-size="11" fill="#1f6f66">360° floor camera</text>
+  <text x="500" y="400" text-anchor="middle" font-size="22" font-weight="bold" fill="#000" fill-opacity="0.08">SALES FLOOR</text>
+
+  <!-- directional cameras: wedge + body -->
+  <g fill="#2a9d8f" fill-opacity="0.16" stroke="#2a9d8f" stroke-width="1.2">
+    <path d="M500,522 L448,578 L552,578 Z"/>
+    <path d="M500,592 L472,655 L528,655 Z"/>
+    <path d="M268,70 L62,150 L190,196 Z"/>
+    <path d="M770,70 L600,196 L700,196 Z"/>
+    <path d="M792,192 L952,100 L952,172 Z"/>
+    <path d="M52,664 L20,758 L160,758 Z"/>
+    <path d="M948,664 L840,758 L980,758 Z"/>
+  </g>
+  <g fill="#1f3a5f">
+    <rect x="493" y="514" width="14" height="10" rx="2"/>
+    <rect x="493" y="586" width="14" height="10" rx="2"/>
+    <rect x="262" y="64" width="14" height="10" rx="2"/>
+    <rect x="764" y="64" width="14" height="10" rx="2"/>
+    <rect x="785" y="186" width="14" height="10" rx="2"/>
+    <rect x="45" y="658" width="14" height="10" rx="2"/>
+    <rect x="941" y="658" width="14" height="10" rx="2"/>
+  </g>
+  <g font-size="10" font-weight="bold" fill="#1f3a5f">
+    <text x="512" y="514">C1 entry ID</text>
+    <text x="512" y="592" fill="#1f3a5f">C2 exit ID</text>
+  </g>
+
+  <!-- vestibule -->
+  <line x1="430" y1="580" x2="430" y2="660" stroke="#333" stroke-width="4"/>
+  <line x1="570" y1="580" x2="570" y2="660" stroke="#333" stroke-width="4"/>
+  <line x1="430" y1="580" x2="470" y2="580" stroke="#333" stroke-width="4"/>
+  <line x1="530" y1="580" x2="570" y2="580" stroke="#333" stroke-width="4"/>
+  <line x1="470" y1="580" x2="530" y2="580" stroke="#e76f51" stroke-width="4" stroke-dasharray="6 4"/>
+  <rect x="468" y="654" width="64" height="12" fill="#fbfbfb"/>
+  <line x1="470" y1="660" x2="530" y2="660" stroke="#e76f51" stroke-width="4" stroke-dasharray="6 4"/>
+  <rect x="438" y="600" width="10" height="46" rx="2" fill="#8e7cc3"/>
+  <rect x="552" y="600" width="10" height="46" rx="2" fill="#8e7cc3"/>
+  <text x="500" y="624" text-anchor="middle" font-size="10" font-weight="bold" fill="#555">VESTIBULE</text>
+  <text x="500" y="637" text-anchor="middle" font-size="9" fill="#555">RFID + foil</text>
+
+  <!-- PVM -->
+  <rect x="585" y="528" width="44" height="26" rx="2" fill="#222"/>
+  <text x="607" y="545" text-anchor="middle" font-size="10" font-weight="bold" fill="#9fe8d0">PVM</text>
+
+  <!-- windows -->
+  <rect x="50" y="624" width="370" height="28" fill="#ece6f7" stroke="#a89bc9"/>
+  <rect x="580" y="624" width="370" height="28" fill="#ece6f7" stroke="#a89bc9"/>
+  <text x="235" y="643" text-anchor="middle" font-size="11" fill="#555">Window display (emptied at night)</text>
+  <text x="765" y="643" text-anchor="middle" font-size="11" fill="#555">Window display (emptied at night)</text>
+
+  <!-- bollards -->
+  <g fill="#444">
+    <circle cx="360" cy="688" r="7"/><circle cx="400" cy="688" r="7"/><circle cx="440" cy="688" r="7"/>
+    <circle cx="560" cy="688" r="7"/><circle cx="600" cy="688" r="7"/><circle cx="640" cy="688" r="7"/>
+  </g>
+
+  <!-- fog generators -->
+  <g fill="#ced4da" stroke="#868e96">
+    <ellipse cx="300" cy="420" rx="26" ry="14"/>
+    <ellipse cx="700" cy="420" rx="26" ry="14"/>
+  </g>
+  <g font-size="10" font-weight="bold" fill="#495057" text-anchor="middle">
+    <text x="300" y="424">FOG</text><text x="700" y="424">FOG</text>
+  </g>
+
+  <!-- intrusion sensors -->
+  <g fill="#f4a261" stroke="#c0661c" stroke-width="1.5">
+    <circle cx="165" cy="114" r="6"/>
+    <circle cx="56" cy="576" r="6"/>
+    <circle cx="944" cy="576" r="6"/>
+    <circle cx="730" cy="215" r="6"/>
+    <circle cx="230" cy="612" r="6"/>
+    <circle cx="770" cy="612" r="6"/>
+    <circle cx="540" cy="76" r="6"/>
+  </g>
+
+  <!-- panic buttons -->
+  <g fill="#d62828" stroke="#7a0b0b" stroke-width="1.5">
+    <circle cx="80" cy="470" r="6"/>
+    <circle cx="450" cy="222" r="6"/>
+    <circle cx="920" cy="470" r="6"/>
+    <circle cx="520" cy="182" r="6"/>
+    <circle cx="240" cy="182" r="6"/>
+    <circle cx="740" cy="182" r="6"/>
+  </g>
+
+  <!-- legend -->
+  <rect x="985" y="60" width="340" height="470" rx="10" fill="#f8f9fa" stroke="#dee2e6"/>
+  <text x="1000" y="86" font-size="15" font-weight="bold" fill="#1f3a5f">Legend</text>
+  <g font-size="13" fill="#333">
+    <path d="M1000,116 L1024,104 L1024,128 Z" fill="#2a9d8f" fill-opacity="0.3" stroke="#2a9d8f"/>
+    <rect x="996" y="111" width="8" height="10" fill="#1f3a5f"/>
+    <text x="1036" y="121">Camera + field of view</text>
+
+    <circle cx="1012" cy="150" r="11" fill="#2a9d8f" fill-opacity="0.1" stroke="#2a9d8f" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="1036" y="155">Overhead counter camera</text>
+
+    <rect x="1004" y="174" width="6" height="22" fill="#8e7cc3"/><rect x="1016" y="174" width="6" height="22" fill="#8e7cc3"/>
+    <text x="1036" y="190">RFID exit portal + foil detection</text>
+
+    <circle cx="1012" cy="219" r="6" fill="#f4a261" stroke="#c0661c" stroke-width="1.5"/>
+    <text x="1036" y="224">Intrusion sensor (PIR/glass/seismic)</text>
+
+    <circle cx="1012" cy="253" r="6" fill="#d62828" stroke="#7a0b0b" stroke-width="1.5"/>
+    <text x="1036" y="258">Panic / hold-up button</text>
+
+    <rect x="998" y="278" width="28" height="18" rx="2" fill="#222"/>
+    <text x="1036" y="292">Public-view monitor (PVM)</text>
+
+    <ellipse cx="1012" cy="321" rx="15" ry="8" fill="#ced4da" stroke="#868e96"/>
+    <text x="1036" y="326">Fog generator</text>
+
+    <rect x="998" y="345" width="28" height="18" fill="#fff4d6" stroke="#e0c27a"/>
+    <text x="1036" y="359">Staff-only zone</text>
+
+    <rect x="998" y="379" width="28" height="18" fill="#cfe8f3" stroke="#3b7ea1"/>
+    <text x="1036" y="393">Display cases (rated glass)</text>
+
+    <rect x="1002" y="412" width="20" height="16" rx="2" fill="#5a1f2c"/>
+    <text x="1036" y="425">Showing mat (one item at a time)</text>
+
+    <line x1="996" y1="454" x2="1028" y2="454" stroke="#e76f51" stroke-width="4" stroke-dasharray="6 4"/>
+    <text x="1036" y="459">Interlocked doors (one opens)</text>
+
+    <circle cx="1004" cy="488" r="6" fill="#444"/><circle cx="1020" cy="488" r="6" fill="#444"/>
+    <text x="1036" y="493">Crash-rated bollards</text>
+  </g>
+
+  <!-- key ideas -->
+  <rect x="985" y="548" width="340" height="210" rx="10" fill="#eef5fb" stroke="#b9d4ea"/>
+  <text x="1000" y="575" font-size="15" font-weight="bold" fill="#1f3a5f">Key design ideas</text>
+  <g font-size="13" fill="#333">
+    <text x="1000" y="602">• High-value stock deep inside, far from door</text>
+    <text x="1000" y="627">• Staff always between customer and cases</text>
+    <text x="1000" y="652">• Every showing mat under an overhead camera</text>
+    <text x="1000" y="677">• Only way out: vestibule + RFID portal</text>
+    <text x="1000" y="702">• Safe room behind two doors, own camera</text>
+    <text x="1000" y="727">• Staff exit has its own RFID portal</text>
+  </g>
+</svg>

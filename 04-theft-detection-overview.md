@@ -24,6 +24,8 @@ So detection must use **several independent signals**.
 
 ## 2. The detection chain
 
+![The theft detection chain](images/detection-chain.svg)
+
 ```
  [Item in case]  ──►  [Item shown]  ──►  [Concealment]  ──►  [Walk to exit]  ──►  [Exit]
        │                   │                  │                    │                │
@@ -110,6 +112,8 @@ only minutes later.
 ## 4. Real-world scenarios
 
 ### Scenario A: palming a ring during showing
+
+![Overhead counter camera detecting a ring being palmed](images/counter-ai-detection.svg)
 - **Without the layers**: the customer sees five rings, palms one, says "I'll think about
   it", leaves. Staff notice 30 minutes later.
 - **With the layers**:

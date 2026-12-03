@@ -22,6 +22,10 @@ Jewellery security is built in layers. Each layer has one job:
 No single layer is enough. A thief who defeats one (rips off a tag, hides from a camera)
 should be caught by another.
 
+![Layered security model](images/layered-defense.svg)
+
+![Example store floor plan](images/store-floor-plan.svg)
+
 ## Files
 
 | # | File | Contents |
@@ -41,6 +45,21 @@ should be caught by another.
 | 13 | [13-insurance-and-crime-networks.md](13-insurance-and-crime-networks.md) | Jewellers' block insurance, requirements, industry alert networks |
 | 14 | [14-system-designs-and-budgets.md](14-system-designs-and-budgets.md) | Example setups by store size, integration, rough cost ranges |
 | 15 | [15-checklists.md](15-checklists.md) | Daily, weekly, incident and audit checklists |
+
+## Diagrams
+
+| Image | Shows |
+|---|---|
+| [layered-defense.svg](images/layered-defense.svg) | Deter / detect / delay / respond / recover layers |
+| [store-floor-plan.svg](images/store-floor-plan.svg) | Example store layout with cameras, sensors, panic buttons, vestibule, RFID portals |
+| [detection-chain.svg](images/detection-chain.svg) | The 5-stage theft detection chain + POS reconciliation |
+| [counter-ai-detection.svg](images/counter-ai-detection.svg) | Overhead counter camera: AI detects a ring being palmed |
+| [rfid-exit-portal.svg](images/rfid-exit-portal.svg) | How an RFID exit portal flags an unsold item |
+| [item-state-reconciliation.svg](images/item-state-reconciliation.svg) | Item status tracking: in safe → in case → on mat → sold / returned / missing |
+| [dori-resolution.svg](images/dori-resolution.svg) | Camera pixel density needed for detect / observe / recognise / identify |
+| [entrance-camera-angle.svg](images/entrance-camera-angle.svg) | Good vs bad entrance camera mounting |
+
+All diagrams are original illustrations (SVG) made for this guide.
 
 ## Quick answer: "How do I catch someone leaving with hidden jewellery?"
 
